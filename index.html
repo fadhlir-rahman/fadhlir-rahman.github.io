@@ -82,10 +82,10 @@
                         <a href="#portfolio" class="text-gray-600 hover:text-primary transition font-medium flex items-center gap-1">
                             Portfolio <i class="fas fa-chevron-down text-xs"></i>
                         </a>
-                        <div class="dropdown-menu hidden absolute top-full left-0 w-64 bg-white shadow-xl rounded-2xl py-3 border border-gray-100 transition-all">
+                        <div class="dropdown-menu hidden absolute top-full left-0 w-72 bg-white shadow-xl rounded-2xl py-3 border border-gray-100 transition-all">
                             <a href="#portfolio-item-1" class="block px-5 py-2.5 text-sm text-gray-700 hover:bg-light hover:text-primary transition">AP/AR & Payroll Automation</a>
                             <a href="#portfolio-item-2" class="block px-5 py-2.5 text-sm text-gray-700 hover:bg-light hover:text-primary transition">Automated Financial Dashboard</a>
-                            <a href="#portfolio-item-3" class="block px-5 py-2.5 text-sm text-gray-700 hover:bg-light hover:text-primary transition">Expense Reconciliation</a>
+                            <a href="#portfolio-item-3" class="block px-5 py-2.5 text-sm text-gray-700 hover:bg-light hover:text-primary transition">Travel & Expense (T&E) Reconciliation</a>
                         </div>
                     </div>
 
@@ -93,7 +93,7 @@
                 </div>
                 <!-- Mobile Menu Button -->
                 <div class="md:hidden flex items-center">
-                    <button class="text-gray-600 hover:text-primary focus:outline-none" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+                    <button aria-label="Toggle Menu" class="text-gray-600 hover:text-primary focus:outline-none p-2" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
                         <i class="fas fa-bars text-2xl"></i>
                     </button>
                 </div>
@@ -108,7 +108,7 @@
                 <a href="#portfolio" class="block px-3 py-2 text-gray-600 font-medium">Portfolio</a>
                 <a href="#portfolio-item-1" class="block px-3 py-2 text-sm text-gray-500 font-normal">↳ AP/AR & Payroll Automation</a>
                 <a href="#portfolio-item-2" class="block px-3 py-2 text-sm text-gray-500 font-normal">↳ Automated Financial Dashboard</a>
-                <a href="#portfolio-item-3" class="block px-3 py-2 text-sm text-gray-500 font-normal">↳ Expense Reconciliation</a>
+                <a href="#portfolio-item-3" class="block px-3 py-2 text-sm text-gray-500 font-normal">↳ Travel & Expense (T&E) Reconciliation</a>
                 <a href="#contact" class="block px-3 py-2 text-gray-600 font-medium">Contact</a>
             </div>
         </div>
@@ -121,7 +121,7 @@
             <div class="flex flex-col-reverse lg:flex-row items-center gap-12">
                 <!-- Text Content -->
                 <div class="flex-1 text-center lg:text-left fade-in-up">
-                    <div class="inline-block px-4 py-2 rounded-full bg-secondary/10 text-primary font-medium text-sm mb-6 border border-secondary/20 flex items-center w-fit mx-auto lg:mx-0">
+                    <div class="inline-flex px-4 py-2 rounded-full bg-secondary/10 text-primary font-medium text-sm mb-6 border border-secondary/20 items-center w-fit mx-auto lg:mx-0">
                         <span class="w-2 h-2 rounded-full bg-green-500 mr-2 animate-pulse"></span>
                         Available for Remote & Global Roles
                     </div>
@@ -132,7 +132,7 @@
                         <strong class="text-primary">Finance Operations Specialist & Cloud Accounting Expert</strong> with over 4 years of experience. I help global organizations optimize cash flow, manage end-to-end AP/AR and payroll, and streamline financial reporting using Xero, QuickBooks, and Advanced Excel.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
-                        <a href="https://drive.google.com/file/d/13zNPYyW_cZuM5Ddusq-W5lLq6TkspK_f/view?usp=sharing" target="_blank" class="px-8 py-4 rounded-full bg-primary text-white font-medium hover:bg-opacity-90 hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 text-center flex items-center justify-center">
+                        <a href="https://drive.google.com/file/d/13zNPYyW_cZuM5Ddusq-W5lLq6TkspK_f/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="px-8 py-4 rounded-full bg-primary text-white font-medium hover:bg-opacity-90 hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 text-center flex items-center justify-center">
                             <i class="fas fa-file-pdf mr-2.5 text-lg"></i> View My Resume <i class="fas fa-external-link-alt ml-2 text-xs"></i>
                         </a>
                     </div>
@@ -157,31 +157,58 @@
             </div>
             
             <div class="bg-light rounded-3xl p-8 md:p-12 shadow-sm border border-gray-100 fade-in-up delay-100">
-                <p class="text-lg text-gray-700 leading-relaxed mb-8 text-center max-w-3xl mx-auto">
-                    I am a dedicated Finance Operations professional specializing in comprehensive Accounts Payable and Receivable management, multi-entity payroll, and seamless month-end reporting. With a proven track record of managing annual operational disbursements exceeding IDR 6 billion, I focus on delivering accurate financial insights, strengthening internal controls, and optimizing accounting workflows for remote and global teams.
+                <p class="text-lg text-gray-700 leading-relaxed mb-10 text-center max-w-3xl mx-auto">
+                    I am a <strong class="text-primary">Finance Operations & Cost Control Specialist</strong> with over 4 years of experience managing financial workflows across project-based and high-volume environments. Combining a <strong class="text-primary">Business Administration</strong> degree with a <strong class="text-primary">Software Engineering</strong> background, I bring a structured, systems-thinking approach to finance—turning manual bookkeeping and fragmented spreadsheets into accurate, automated workflows using Xero, QuickBooks, and Advanced Excel.
                 </p>
                 
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-6">
-                    <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition text-center border border-gray-50 group">
-                        <div class="w-14 h-14 bg-secondary/10 text-secondary rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition">
-                            <i class="fas fa-file-invoice-dollar text-2xl"></i>
+                <!-- 3 Industry & Role Experience Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Industry 1: Oil & Gas Services -->
+                    <div class="bg-white p-7 rounded-2xl shadow-sm hover:shadow-md transition border border-gray-100 flex flex-col">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-semibold tracking-wide">
+                                Oil & Gas Services
+                            </span>
+                            <div class="w-10 h-10 bg-secondary/15 text-primary rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-oil-well text-base"></i>
+                            </div>
                         </div>
-                        <h3 class="font-heading font-semibold text-lg mb-2">Month-End Close & Recon</h3>
-                        <p class="text-gray-500 text-sm">Ensuring accurate and timely month-end closing, multi-currency bank reconciliations, and financial statement preparation.</p>
+                        <h3 class="font-heading font-bold text-lg text-primary mb-2.5">Finance Operations & Cost Control</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">
+                            Managed end-to-end AP/AR, treasury cash flows (IDR 6B+ annually), multi-entity payroll, and project budget variance analysis (IDR 500M–700M/month) with 100% on-time disbursements.
+                        </p>
                     </div>
-                    <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition text-center border border-gray-50 group">
-                        <div class="w-14 h-14 bg-secondary/10 text-secondary rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition">
-                            <i class="fas fa-users text-2xl"></i>
+
+                    <!-- Industry 2: Public Infrastructure Sector -->
+                    <div class="bg-white p-7 rounded-2xl shadow-sm hover:shadow-md transition border border-gray-100 flex flex-col">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-semibold tracking-wide">
+                                Public Infrastructure Sector
+                            </span>
+                            <div class="w-10 h-10 bg-secondary/15 text-primary rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-building-columns text-base"></i>
+                            </div>
                         </div>
-                        <h3 class="font-heading font-semibold text-lg mb-2">AP/AR & Payroll</h3>
-                        <p class="text-gray-500 text-sm">Managing end-to-end billing, vendor disbursements, and accurate multi-entity payroll processing with strict compliance.</p>
+                        <h3 class="font-heading font-bold text-lg text-primary mb-2.5">Travel & Expense (T&E) Administration</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">
+                            Administered monthly business travel budgets (~IDR 300M+/month) and audited 100+ reimbursement claims per month, reducing processing delays by 25% with full audit compliance.
+                        </p>
                     </div>
-                    <div class="bg-white p-6 rounded-2xl shadow-sm hover:shadow-md transition text-center border border-gray-50 group">
-                        <div class="w-14 h-14 bg-secondary/10 text-secondary rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition">
-                            <i class="fas fa-chart-line text-2xl"></i>
+
+                    <!-- Industry 3: Fertilizer Manufacturing -->
+                    <div class="bg-white p-7 rounded-2xl shadow-sm hover:shadow-md transition border border-gray-100 flex flex-col">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-semibold tracking-wide">
+                                Fertilizer Manufacturing
+                            </span>
+                            <div class="w-10 h-10 bg-secondary/15 text-primary rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-boxes-stacked text-base"></i>
+                            </div>
                         </div>
-                        <h3 class="font-heading font-semibold text-lg mb-2">Data & Dashboarding</h3>
-                        <p class="text-gray-500 text-sm">Building automated financial dashboards and streamlining reporting workflows using Advanced Excel & Google Sheets.</p>
+                        <h3 class="font-heading font-bold text-lg text-primary mb-2.5">Supply Chain & Quota Allocation</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">
+                            Compiled annual agricultural demand forecasts (in metric tons) and managed regional quota allocations across nationwide distribution networks, ensuring data accuracy and structured supply planning.
+                        </p>
                     </div>
                 </div>
             </div>
@@ -197,18 +224,39 @@
             </div>
             
             <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
-                <!-- Tech Skills -->
-                <div class="fade-in-up delay-100 bg-light p-8 rounded-3xl">
-                    <h3 class="text-2xl font-heading font-bold text-primary mb-6 flex items-center"><i class="fas fa-laptop-code text-secondary mr-3"></i> Technical Proficiency</h3>
-                    <div class="flex flex-wrap gap-3">
-                        <span class="px-4 py-2 bg-white shadow-sm border border-gray-100 rounded-lg font-medium text-gray-700">Xero</span>
-                        <span class="px-4 py-2 bg-white shadow-sm border border-gray-100 rounded-lg font-medium text-gray-700">QuickBooks Online</span>
-                        <span class="px-4 py-2 bg-white shadow-sm border border-gray-100 rounded-lg font-medium text-gray-700">Advanced Excel (Power Query)</span>
-                        <span class="px-4 py-2 bg-white shadow-sm border border-gray-100 rounded-lg font-medium text-gray-700">Bank Reconciliations</span>
-                        <span class="px-4 py-2 bg-white shadow-sm border border-gray-100 rounded-lg font-medium text-gray-700">Payroll Processing</span>
-                        <span class="px-4 py-2 bg-white shadow-sm border border-gray-100 rounded-lg font-medium text-gray-700">Google Sheets</span>
-                        <span class="px-4 py-2 bg-white shadow-sm border border-gray-100 rounded-lg font-medium text-gray-700">AP / AR Management</span>
-                        <span class="px-4 py-2 bg-white shadow-sm border border-gray-100 rounded-lg font-medium text-gray-700">Data Dashboards</span>
+                <!-- Tech Skills & Languages -->
+                <div class="fade-in-up delay-100 bg-light p-8 rounded-3xl flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-2xl font-heading font-bold text-primary mb-6 flex items-center"><i class="fas fa-laptop-code text-secondary mr-3"></i> Technical Proficiency</h3>
+                        <div class="flex flex-wrap gap-3 mb-8">
+                            <span class="px-4 py-2 bg-white shadow-sm border border-gray-100 rounded-lg font-medium text-gray-700 text-sm">Xero</span>
+                            <span class="px-4 py-2 bg-white shadow-sm border border-gray-100 rounded-lg font-medium text-gray-700 text-sm">QuickBooks Online</span>
+                            <span class="px-4 py-2 bg-white shadow-sm border border-gray-100 rounded-lg font-medium text-gray-700 text-sm">Advanced Excel (Power Query)</span>
+                            <span class="px-4 py-2 bg-white shadow-sm border border-gray-100 rounded-lg font-medium text-gray-700 text-sm">Bank Reconciliations</span>
+                            <span class="px-4 py-2 bg-white shadow-sm border border-gray-100 rounded-lg font-medium text-gray-700 text-sm">Payroll Processing</span>
+                            <span class="px-4 py-2 bg-white shadow-sm border border-gray-100 rounded-lg font-medium text-gray-700 text-sm">Google Sheets</span>
+                            <span class="px-4 py-2 bg-white shadow-sm border border-gray-100 rounded-lg font-medium text-gray-700 text-sm">AP / AR Management</span>
+                            <span class="px-4 py-2 bg-white shadow-sm border border-gray-100 rounded-lg font-medium text-gray-700 text-sm">Data Dashboards</span>
+                            <span class="px-4 py-2 bg-white shadow-sm border border-gray-100 rounded-lg font-medium text-gray-700 text-sm">Budgeting & Cost Control</span>
+                            <span class="px-4 py-2 bg-white shadow-sm border border-gray-100 rounded-lg font-medium text-gray-700 text-sm">Financial Reconciliation</span>
+                        </div>
+                    </div>
+
+                    <!-- Language Proficiency Card -->
+                    <div class="bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden">
+                        <div class="px-5 pt-4 pb-2 flex items-center text-xs font-bold uppercase tracking-wider text-gray-400">
+                            <i class="fas fa-globe text-secondary mr-2"></i> Languages
+                        </div>
+                        <div class="divide-y divide-gray-100">
+                            <div class="px-5 py-3 flex items-center justify-between">
+                                <span class="font-semibold text-gray-800 text-sm">English</span>
+                                <span class="px-3 py-1 rounded-full bg-secondary/15 text-primary text-xs font-semibold">Full Professional</span>
+                            </div>
+                            <div class="px-5 py-3 flex items-center justify-between">
+                                <span class="font-semibold text-gray-800 text-sm">Indonesian</span>
+                                <span class="px-3 py-1 rounded-full bg-gray-100 text-gray-600 text-xs font-medium">Native</span>
+                            </div>
+                        </div>
                     </div>
                 </div>
 
@@ -226,13 +274,13 @@
                                 <h4 class="font-bold text-gray-800 text-lg">Xero Certified Specialist</h4>
                                 <p class="text-sm text-gray-500 mb-3">Comprehensive proficiency in cloud accounting setup, recon, and reporting.</p>
                                 <div class="flex flex-wrap gap-2">
-                                    <a href="https://learning.central.xero.com/student/award/wP9PQM69eZuJTtFmQ7atk1ST" target="_blank" class="inline-flex items-center px-3 py-1.5 bg-[#13B5EA] text-white text-xs font-semibold rounded-lg hover:bg-opacity-90 transition transform hover:-translate-y-0.5">
+                                    <a href="https://learning.central.xero.com/student/award/wP9PQM69eZuJTtFmQ7atk1ST" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-3 py-1.5 bg-[#13B5EA] text-white text-xs font-semibold rounded-lg hover:bg-opacity-90 transition transform hover:-translate-y-0.5">
                                         Level 3 (Specialist) <i class="fas fa-external-link-alt ml-1.5 text-[10px]"></i>
                                     </a>
-                                    <a href="https://learning.central.xero.com/student/award/nCfX2Uv97KMp6FHJ4KiCjc7w" target="_blank" class="inline-flex items-center px-2 py-1.5 bg-[#13B5EA]/10 text-[#13B5EA] text-xs font-medium rounded-lg hover:bg-[#13B5EA]/20 transition">
+                                    <a href="https://learning.central.xero.com/student/award/nCfX2Uv97KMp6FHJ4KiCjc7w" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-2 py-1.5 bg-[#13B5EA]/10 text-[#13B5EA] text-xs font-medium rounded-lg hover:bg-[#13B5EA]/20 transition">
                                         Level 2 <i class="fas fa-link ml-1 text-[10px]"></i>
                                     </a>
-                                    <a href="https://learning.central.xero.com/student/award/jrtgXgK1qREGKWchEPp1ZMs6" target="_blank" class="inline-flex items-center px-2 py-1.5 bg-[#13B5EA]/10 text-[#13B5EA] text-xs font-medium rounded-lg hover:bg-[#13B5EA]/20 transition">
+                                    <a href="https://learning.central.xero.com/student/award/jrtgXgK1qREGKWchEPp1ZMs6" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-2 py-1.5 bg-[#13B5EA]/10 text-[#13B5EA] text-xs font-medium rounded-lg hover:bg-[#13B5EA]/20 transition">
                                         Level 1 <i class="fas fa-link ml-1 text-[10px]"></i>
                                     </a>
                                 </div>
@@ -244,18 +292,18 @@
                             <div class="w-12 h-12 rounded-full bg-[#2CA01C]/10 flex items-center justify-center flex-shrink-0 mr-4">
                                 <i class="fas fa-sync-alt fa-spin text-[#2CA01C] text-xl" style="animation-duration: 3s;"></i>
                             </div>
-                            <div class="w-full flex justify-between items-start">
+                            <div class="w-full flex justify-between items-start gap-2">
                                 <div>
                                     <h4 class="font-bold text-gray-800 text-lg">QuickBooks Online ProAdvisor</h4>
                                     <p class="text-sm text-gray-500 mb-2">Intuit Academy</p>
                                 </div>
-                                <span class="inline-flex items-center px-2.5 py-1 bg-yellow-50 text-yellow-600 border border-yellow-200 text-xs rounded-md font-semibold">
+                                <span class="inline-flex items-center px-2.5 py-1 bg-yellow-50 text-yellow-600 border border-yellow-200 text-xs rounded-md font-semibold flex-shrink-0">
                                     <i class="fas fa-hourglass-half mr-1.5"></i> In Progress
                                 </span>
                             </div>
                         </div>
 
-                        <!-- Brevet Tax -->
+                        <!-- Brevet Tax (Combined Link) -->
                         <div class="flex items-start p-5 bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition">
                             <div class="w-12 h-12 rounded-full bg-red-50 flex items-center justify-center flex-shrink-0 mr-4">
                                 <i class="fas fa-file-invoice-dollar text-red-500 text-xl"></i>
@@ -268,11 +316,8 @@
                                     </div>
                                 </div>
                                 <div class="flex flex-wrap gap-2">
-                                    <a href="#" target="_blank" class="inline-flex items-center px-3 py-1.5 bg-red-50 text-red-600 border border-red-200 text-xs font-semibold rounded-lg hover:bg-red-100 transition">
-                                        Brevet A Certificate <i class="fas fa-external-link-alt ml-1.5 text-[10px]"></i>
-                                    </a>
-                                    <a href="#" target="_blank" class="inline-flex items-center px-3 py-1.5 bg-red-50 text-red-600 border border-red-200 text-xs font-semibold rounded-lg hover:bg-red-100 transition">
-                                        Brevet B Certificate <i class="fas fa-external-link-alt ml-1.5 text-[10px]"></i>
+                                    <a href="https://drive.google.com/file/d/14OuLYcIdyTu8VG7B34-pm3GQu_eMMMlj/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-3.5 py-1.5 bg-red-50 text-red-600 border border-red-200 text-xs font-semibold rounded-lg hover:bg-red-100 transition">
+                                        Brevet A & B Certificate <i class="fas fa-external-link-alt ml-1.5 text-[10px]"></i>
                                     </a>
                                 </div>
                             </div>
@@ -283,7 +328,7 @@
         </div>
     </section>
 
-    <!-- Portfolio & Case Studies -->
+    <!-- Portfolio & Case Studies (Zero-Image Pure CSS KPI Headers) -->
     <section id="portfolio" class="py-20 bg-light">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16 fade-in-up">
@@ -293,51 +338,101 @@
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- Portfolio Item 1 -->
-                <div id="portfolio-item-1" class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 fade-in-up delay-100 group flex flex-col">
-                    <div class="relative overflow-hidden h-48">
-                        <img src="https://placehold.co/600x400/8FBC8F/FFFFFF?text=AP/AR+%26+Payroll" alt="AP AR Payroll" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                <!-- Portfolio Item 1: AP/AR & Payroll Automation -->
+                <div id="portfolio-item-1" class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 fade-in-up delay-100 group flex flex-col border border-gray-100">
+                    <!-- Fixed-Height CSS Executive KPI Banner -->
+                    <div class="bg-primary text-white h-44 flex flex-col justify-between p-7 relative overflow-hidden">
+                        <div class="flex items-center justify-between">
+                            <span class="px-2.5 py-1 rounded-md bg-white/15 text-white text-[11px] font-bold uppercase tracking-wider">
+                                Financial Ops
+                            </span>
+                            <div class="w-9 h-9 rounded-xl bg-secondary/25 text-secondary flex items-center justify-center">
+                                <i class="fas fa-money-check-dollar text-base"></i>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="text-xs text-white/80 font-medium">Key Impact</div>
+                            <div class="font-heading font-bold text-base sm:text-lg tracking-tight text-white mt-0.5 leading-snug">
+                                IDR 6B+ (~$380K+) Flow • 100% On-Time
+                            </div>
+                        </div>
                     </div>
+
                     <div class="p-8 flex-grow flex flex-col">
-                        <div class="text-xs font-bold text-secondary mb-2 uppercase tracking-wide">Financial Ops</div>
                         <h3 class="font-heading font-bold text-xl text-primary mb-4">AP/AR & Payroll Automation</h3>
-                        <p class="text-gray-600 text-sm mb-2"><strong class="text-gray-800">Challenge:</strong> High volume of manual vendor disbursements and complex multi-entity payroll calculations.</p>
-                        <p class="text-gray-600 text-sm mb-6 flex-grow"><strong class="text-gray-800">Result:</strong> Streamlined ~$500K annual disbursements and automated payroll approvals, achieving 100% on-time execution.</p>
+                        <p class="text-gray-600 text-sm mb-2.5"><strong class="text-gray-800">Challenge:</strong> High volume of manual vendor disbursements and complex multi-entity payroll calculations.</p>
+                        <p class="text-gray-600 text-sm mb-6 flex-grow"><strong class="text-gray-800">Result:</strong> Streamlined IDR 6B+ (~$380K+) annual disbursements and automated multi-tier payroll approvals, achieving 100% on-time execution.</p>
                         
-                        <a href="#" target="_blank" class="inline-flex items-center justify-center px-4 py-2 bg-primary/10 text-primary font-medium rounded-lg hover:bg-primary hover:text-white transition w-full">
-                            View Case Study <i class="fas fa-external-link-alt ml-2 text-xs"></i>
-                        </a>
+                        <!-- Two Equal Side-by-Side Buttons -->
+                        <div class="grid grid-cols-2 gap-2.5 mt-auto">
+                            <a href="#" class="h-10 inline-flex items-center justify-center px-3 bg-primary/10 text-primary text-xs font-semibold rounded-lg hover:bg-primary hover:text-white transition whitespace-nowrap">
+                                AP/AR Sample <i class="fas fa-external-link-alt ml-1.5 text-[10px]"></i>
+                            </a>
+                            <a href="https://docs.google.com/spreadsheets/d/1CaTJlkcYVFsE32Ow_7HfxyUUhkYvFxU6/edit?usp=sharing&ouid=108797839103747871869&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer" class="h-10 inline-flex items-center justify-center px-3 bg-primary/10 text-primary text-xs font-semibold rounded-lg hover:bg-primary hover:text-white transition whitespace-nowrap">
+                                Payroll Sample <i class="fas fa-external-link-alt ml-1.5 text-[10px]"></i>
+                            </a>
+                        </div>
                     </div>
                 </div>
-                <!-- Portfolio Item 2 -->
-                <div id="portfolio-item-2" class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 fade-in-up delay-200 group flex flex-col">
-                    <div class="relative overflow-hidden h-48">
-                        <img src="https://placehold.co/600x400/1A365D/FFFFFF?text=Data+Dashboard" alt="Dashboard" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+
+                <!-- Portfolio Item 2: Automated Financial Dashboard -->
+                <div id="portfolio-item-2" class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 fade-in-up delay-200 group flex flex-col border border-gray-100">
+                    <!-- Fixed-Height CSS Executive KPI Banner -->
+                    <div class="bg-[#1B4332] text-white h-44 flex flex-col justify-between p-7 relative overflow-hidden">
+                        <div class="flex items-center justify-between">
+                            <span class="px-2.5 py-1 rounded-md bg-white/15 text-white text-[11px] font-bold uppercase tracking-wider">
+                                Reporting
+                            </span>
+                            <div class="w-9 h-9 rounded-xl bg-white/15 text-secondary flex items-center justify-center">
+                                <i class="fas fa-chart-pie text-base"></i>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="text-xs text-white/80 font-medium">Key Impact</div>
+                            <div class="font-heading font-bold text-base sm:text-lg tracking-tight text-white mt-0.5 leading-snug">
+                                1,000+ Entries • -30% Reporting Time
+                            </div>
+                        </div>
                     </div>
+
                     <div class="p-8 flex-grow flex flex-col">
-                        <div class="text-xs font-bold text-[#1A365D] mb-2 uppercase tracking-wide">Reporting</div>
                         <h3 class="font-heading font-bold text-xl text-primary mb-4">Automated Financial Dashboard</h3>
-                        <p class="text-gray-600 text-sm mb-2"><strong class="text-gray-800">Challenge:</strong> Disorganized financial data spread across multiple remote project sources.</p>
+                        <p class="text-gray-600 text-sm mb-2.5"><strong class="text-gray-800">Challenge:</strong> Disorganized financial data spread across multiple remote project sources.</p>
                         <p class="text-gray-600 text-sm mb-6 flex-grow"><strong class="text-gray-800">Result:</strong> Cleansed 1,000+ data entries and built interactive Google Sheets dashboards, cutting reporting preparation time by 30%.</p>
                         
-                        <a href="#" target="_blank" class="inline-flex items-center justify-center px-4 py-2 bg-primary/10 text-primary font-medium rounded-lg hover:bg-primary hover:text-white transition w-full">
-                            View Dashboard Sample <i class="fas fa-external-link-alt ml-2 text-xs"></i>
+                        <a href="#" class="h-10 inline-flex items-center justify-center px-4 bg-primary/10 text-primary text-xs font-semibold rounded-lg hover:bg-primary hover:text-white transition whitespace-nowrap w-full mt-auto">
+                            View Dashboard Sample <i class="fas fa-external-link-alt ml-1.5 text-[10px]"></i>
                         </a>
                     </div>
                 </div>
-                <!-- Portfolio Item 3 -->
-                <div id="portfolio-item-3" class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 fade-in-up delay-300 group flex flex-col">
-                    <div class="relative overflow-hidden h-48">
-                        <img src="https://placehold.co/600x400/333333/FFFFFF?text=Expense+Recon" alt="Reconciliation" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+
+                <!-- Portfolio Item 3: Travel & Expense (T&E) Reconciliation -->
+                <div id="portfolio-item-3" class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 fade-in-up delay-300 group flex flex-col border border-gray-100">
+                    <!-- Fixed-Height CSS Executive KPI Banner -->
+                    <div class="bg-[#1E293B] text-white h-44 flex flex-col justify-between p-7 relative overflow-hidden">
+                        <div class="flex items-center justify-between">
+                            <span class="px-2.5 py-1 rounded-md bg-white/15 text-white text-[11px] font-bold uppercase tracking-wider">
+                                Compliance
+                            </span>
+                            <div class="w-9 h-9 rounded-xl bg-secondary/20 text-secondary flex items-center justify-center">
+                                <i class="fas fa-receipt text-base"></i>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="text-xs text-white/80 font-medium">Key Impact</div>
+                            <div class="font-heading font-bold text-base sm:text-lg tracking-tight text-white mt-0.5 leading-snug">
+                                100+ Claims/Mo • -25% Delay
+                            </div>
+                        </div>
                     </div>
+
                     <div class="p-8 flex-grow flex flex-col">
-                        <div class="text-xs font-bold text-gray-500 mb-2 uppercase tracking-wide">Compliance</div>
-                        <h3 class="font-heading font-bold text-xl text-primary mb-4">Expense Reconciliation</h3>
-                        <p class="text-gray-600 text-sm mb-2"><strong class="text-gray-800">Challenge:</strong> Delayed employee reimbursements and unstructured travel expense records (T&E).</p>
-                        <p class="text-gray-600 text-sm mb-6 flex-grow"><strong class="text-gray-800">Result:</strong> Optimized verification workflows for 100+ claims/month, reducing delays by 25% and ensuring audit-ready documentation.</p>
+                        <h3 class="font-heading font-bold text-xl text-primary mb-4">Travel & Expense (T&E) Reconciliation</h3>
+                        <p class="text-gray-600 text-sm mb-2.5"><strong class="text-gray-800">Challenge:</strong> Delayed field crew reimbursements and unstructured travel cash advances across remote operations.</p>
+                        <p class="text-gray-600 text-sm mb-6 flex-grow"><strong class="text-gray-800">Result:</strong> Standardized receipt verification and cash advance reconciliation for 100+ monthly claims, cutting delays by 25% with audit-ready records.</p>
                         
-                        <a href="#" target="_blank" class="inline-flex items-center justify-center px-4 py-2 bg-primary/10 text-primary font-medium rounded-lg hover:bg-primary hover:text-white transition w-full">
-                            View Audit Report <i class="fas fa-external-link-alt ml-2 text-xs"></i>
+                        <a href="#" class="h-10 inline-flex items-center justify-center px-4 bg-primary/10 text-primary text-xs font-semibold rounded-lg hover:bg-primary hover:text-white transition whitespace-nowrap w-full mt-auto">
+                            View T&E Recon Sample <i class="fas fa-external-link-alt ml-1.5 text-[10px]"></i>
                         </a>
                     </div>
                 </div>
@@ -406,18 +501,18 @@
                     </div>
                 </div>
 
-                <button id="prev-slide" class="absolute left-0 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/10 hover:bg-secondary text-white flex items-center justify-center transition focus:outline-none backdrop-blur-sm z-20">
+                <button id="prev-slide" aria-label="Previous Testimonial" class="absolute left-0 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/10 hover:bg-secondary text-white flex items-center justify-center transition focus:outline-none backdrop-blur-sm z-20">
                     <i class="fas fa-chevron-left"></i>
                 </button>
-                <button id="next-slide" class="absolute right-0 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/10 hover:bg-secondary text-white flex items-center justify-center transition focus:outline-none backdrop-blur-sm z-20">
+                <button id="next-slide" aria-label="Next Testimonial" class="absolute right-0 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/10 hover:bg-secondary text-white flex items-center justify-center transition focus:outline-none backdrop-blur-sm z-20">
                     <i class="fas fa-chevron-right"></i>
                 </button>
             </div>
             
             <div class="flex justify-center space-x-3 mt-8" id="slider-dots">
-                <button class="w-3 h-3 rounded-full bg-secondary transition"></button>
-                <button class="w-3 h-3 rounded-full bg-white/30 hover:bg-white/50 transition"></button>
-                <button class="w-3 h-3 rounded-full bg-white/30 hover:bg-white/50 transition"></button>
+                <button aria-label="Slide 1" class="w-3 h-3 rounded-full bg-secondary transition"></button>
+                <button aria-label="Slide 2" class="w-3 h-3 rounded-full bg-white/30 hover:bg-white/50 transition"></button>
+                <button aria-label="Slide 3" class="w-3 h-3 rounded-full bg-white/30 hover:bg-white/50 transition"></button>
             </div>
         </div>
     </section>
@@ -438,7 +533,7 @@
                     <i class="fas fa-envelope text-primary text-xl mr-3"></i>
                     <span class="font-medium text-dark">rahman.fadhlir@gmail.com</span>
                 </a>
-                <a href="https://linkedin.com/in/rahman-fadhlir" target="_blank" class="flex items-center justify-center px-6 py-4 bg-[#0077b5]/10 rounded-2xl hover:bg-[#0077b5]/20 transition shadow-sm border border-[#0077b5]/20">
+                <a href="https://linkedin.com/in/rahman-fadhlir" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center px-6 py-4 bg-[#0077b5]/10 rounded-2xl hover:bg-[#0077b5]/20 transition shadow-sm border border-[#0077b5]/20">
                     <i class="fab fa-linkedin text-[#0077b5] text-xl mr-3"></i>
                     <span class="font-medium text-dark">Connect on LinkedIn</span>
                 </a>
@@ -450,17 +545,22 @@
     <footer class="bg-gray-50 py-8 border-t border-gray-200 text-center">
         <div class="max-w-6xl mx-auto px-4">
             <p class="text-gray-500 text-sm">
-                &copy; <script>document.write(new Date().getFullYear())</script> Fadhlir Rahman. All Rights Reserved.
+                &copy; <span id="copyright-year"></span> Fadhlir Rahman. All Rights Reserved.
             </p>
         </div>
     </footer>
 
     <!-- Scripts -->
     <script>
+        document.getElementById('copyright-year').textContent = new Date().getFullYear();
+
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
                 const targetId = this.getAttribute('href');
-                if (targetId === '#') return;
+                if (targetId === '#') {
+                    e.preventDefault();
+                    return;
+                }
                 const targetElement = document.querySelector(targetId);
                 if (targetElement) {
                     e.preventDefault();
@@ -489,10 +589,12 @@
         const prevBtn = document.getElementById('prev-slide');
         const nextBtn = document.getElementById('next-slide');
         const dots = document.querySelectorAll('#slider-dots button');
+        const testimonialSection = document.getElementById('testimonials');
         
         if (track) {
             let currentIndex = 0;
             const totalSlides = 3;
+            let isPaused = false;
 
             function updateDropdownOrSlider() {
                 track.style.transform = `translateX(-${currentIndex * 100}%)`;
@@ -524,9 +626,16 @@
                 });
             });
 
+            if (testimonialSection) {
+                testimonialSection.addEventListener('mouseenter', () => { isPaused = true; });
+                testimonialSection.addEventListener('mouseleave', () => { isPaused = false; });
+            }
+
             setInterval(() => {
-                currentIndex = (currentIndex === totalSlides - 1) ? 0 : currentIndex + 1;
-                updateDropdownOrSlider();
+                if (!isPaused) {
+                    currentIndex = (currentIndex === totalSlides - 1) ? 0 : currentIndex + 1;
+                    updateDropdownOrSlider();
+                }
             }, 6000);
         }
     </script>
